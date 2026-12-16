@@ -16,9 +16,9 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
 
 # Titre de votre projet
 
-**Équipe :** Prénom Nom, Prénom Nom · Statistiques exploratoires · *date*
+**Équipe :** Mermoz Borel KENGNI FOUDJIO · Statistiques exploratoires · *16 décembre 2026*
 
-**Jeu de données :** *nom du jeu* ([fiche](catalogue/nom_du_jeu/FICHE.md))
+**Jeu de données :** *centrales* ([fiche](catalogue/centrales/FICHE.md))
 
 ## Question
 
@@ -31,8 +31,8 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
 ## Reproduire l'analyse
 
 ```bash
-git clone https://github.com/<pseudo>/stats-exploratoires-nom1-nom2.git
-cd stats-exploratoires-nom1-nom2
+git clone https://github.com/Leborelien/-stats-exploratoires-KENGNI.git
+cd -stats-exploratoires-KENGNI.git
 pip install -r requirements.txt
 jupyter lab notebooks/analyse.ipynb
 ```
