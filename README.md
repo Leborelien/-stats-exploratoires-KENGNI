@@ -1,4 +1,4 @@
-# Titre de votre projet : *à compléter*
+# Les centrales électriques du monde : puissance, âge du parc et facteur de charge
 
 **Jeu de données :** *Centrales électriques du monde* ([fiche](catalogue/centrales/FICHE.md))
 
@@ -13,8 +13,8 @@ Global Power Plant Database (World Resources Institute), licence CC BY 4.0. Une 
 ## Reproduire l'analyse
 
 ```bash
-git clone <lien de votre dépôt>
-cd stats-exploratoires-KENGNI
+git clone https://github.com/Leborelien/-stats-exploratoires-KENGNI.git
+cd -stats-exploratoires-KENGNI
 pip install -r requirements.txt
 jupyter lab notebooks/analyse.ipynb
 ```
@@ -26,6 +26,8 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 1. Puissance et production 2019 sont fortement liées (Pearson r = 0,865 ; Spearman ρ = 0,783).
 2. La production médiane d'une centrale nucléaire est de 14 445 GWh, contre 1 873 GWh pour le charbon.
 3. 63,9 % des centrales à charbon recensées sont en Asie.
+4. Le facteur de charge moyen est de 0,883 pour le nucléaire, contre 0,211 pour l'éolien et le solaire réunis (écart de 0,672 ; test de Welch, p < 0,001).
+5. L'année médiane de mise en service est 1995 en Europe, contre 2004 à 2009 dans les autres régions (ANOVA, η² = 0,05).
 
 ![Puissance et production en 2019](figures/puissance_production.png)
 
@@ -46,13 +48,13 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 ## Répartition du travail
 
-*À compléter*
+Le travail a été fait par moi uniquement.
 
 ## Usage de l'IA
 
-Claude : aide au code de nettoyage et de graphiques, rédaction de lectures de figures et de ce README. *À compléter : ce que vous avez gardé ou modifié.*
+Claude : aide au code de nettoyage du code, organisation de la syntaxe du resumé des figures.
 
 ## Sources
 
 - Données : Global Power Plant Database, World Resources Institute (https://github.com/wri/global-power-plant-database), CC BY 4.0. *À remplacer par la citation exacte de la fiche.*
-- Code repris d'un site ou d'un tutoriel : *à compléter*
+- Code repris d'un site ou d'un tutoriel : Code repris d'un tutoriel.
